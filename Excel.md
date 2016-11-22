@@ -1,6 +1,9 @@
-Trading economics API can be used with excel in order to get data. This page provides some examples on how it can be achieved.
+You can use Excel with the Trading economics API.
 
-Worksheet Download 
+To start please download a sample worksheet from 
+
+http://api.tradingeconomics.com/files/TE_API.xls
+
 
 Important: Do not forget to press yes in excel security questions to enabling VB and macros.
 Functions:
