@@ -1,4 +1,4 @@
-You the Trading economics API to import data directly into your Excel spreadsheet. 
+The Trading economics API to import data directly into your Excel spreadsheet. 
 
 To start please download a sample worksheet from 
 
