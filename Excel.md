@@ -2,5 +2,7 @@ The Trading economics API to import data directly into your Excel spreadsheet. T
 
 http://api.tradingeconomics.com/files/TE_API.xls
 
+
 Documentation
+
 http://api.tradingeconomics.com/documentation#excel
