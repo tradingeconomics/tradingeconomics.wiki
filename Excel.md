@@ -1,11 +1,9 @@
-You can use Excel with the Trading economics API.
-
-To start please download a sample worksheet from 
+You can use Excel with the Trading economics API. To start please download a sample worksheet from 
 
 http://api.tradingeconomics.com/files/TE_API.xls
 
 
-Important: Do not forget to press yes in excel security questions to enabling VB and macros.
+
 Functions:
 
 Latest Value
@@ -31,3 +29,6 @@ In order to use macros, you have to set the credentials (user key/secret) on "Co
 
 TE_BTN_GET_DATA()
 Gets executed on "Get Data" button click.
+
+
+Important: Do not forget to press yes in excel security questions to enabling VB and macros.
