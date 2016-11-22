@@ -1,7 +1,8 @@
-You can use Excel with the Trading economics API. To start please download a sample worksheet from 
+You the Trading economics API to import data directly into your Excel spreadsheet. 
+
+To start please download a sample worksheet from 
 
 http://api.tradingeconomics.com/files/TE_API.xls
-
 
 
 Functions:
