@@ -1,4 +1,6 @@
 
+#Trading Economics - Python
+
 The Trading Economics Application Programming Interface (API) provides direct access to our data. It allows you to download millions of rows of historical data, to query our real-time economic calendar and to subscribe to updates. Providing several request methods to query our databases, with samples available in different programming languages, it is the best way to export data in XML, CSV or JSON format. The API can be used to feed a custom developed application, a public website or just off-the-shelf software like Microsoft Excel. More at http://www.tradingeconomics.com/analytics/api.aspx
 
 
@@ -20,10 +22,10 @@ pip install tradingeconomics
 
 Install using easy_install 
 ```python
-easy_install https://pypi.python.org/packages/4c/b4/e2e2a9668be305a42c0644b3eb5d4d1034ae062653ef737d7e80c1423d28/tradingeconomics-0.2.3.tar.gz
+easy_install https://pypi.python.org/packages/67/ef/fce59528d5f772c8ecf8ae21f119a976c3c7aa740646a4eb4d536b3e4442/tradingeconomics-0.2.4.zip
 ```
 
-Install directly from GitHub by downloading the latest folder from https://github.com/ieconomics/open-api/tree/master/python/dist and run
+Install directly from GitHub by downloading https://github.com/ieconomics/open-api/archive/v0.2.4.zip and run
 
 ```bash
 python setup.py install
@@ -40,7 +42,7 @@ te.login('APIkey')
 ```
 If you don't have APIkey just left empty space in brackets.  
 
-**Note:** Without APIkey  datasets will default to returning sample data.
+**Note:** Without APIkey  data sets will default to returning sample data.
 
 Results are available in different formats, such as : JSON, pandas.DataFrame or dictionary.
 
@@ -63,7 +65,7 @@ Out[1]:
 1       0.7%  
 2       0.1%  
 ``` 
-In some cases initial date and end date could be specified
+In some cases(getCalendarData and getHistoricalData), the start date(initDate) and end date(endDate) of the results can be specified
 ```python
 In [2]: te.getHistoricalData(country = 'United Kingdom', indicator = 'GDP', endDate= '2015-01-01')
 
@@ -79,7 +81,9 @@ Out[2]:
 2013-12-31  2712.30
 2014-12-31  2990.20
 ```
+**Note:** Making request for one country and one indicator, without putting country name and indicator name in square brackets, the result, by default, will be of the *pandas.DataFrame* type(example above).
 
+Putting country name or indicator name in square brackets the result, by default, will be of the *dictionary* type.
 For several countries and indicators
 ```python
 te.getHistoricalData(country = ['United States', 'Germany'], indicator = ['Exports','Imports', 'GDP'], initDate= '1990-01-01', endDate= '2015-01-01')
@@ -107,6 +111,7 @@ Easy graphical representation
 import matplotlib.pyplot as plt
 mydata = te.getHistoricalData(country = 'United Kingdom', indicator = 'GDP')
 plt.plot(mydata)
+plt.show()
 ```
 
 
