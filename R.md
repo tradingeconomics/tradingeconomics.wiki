@@ -29,7 +29,7 @@ In R Console type
 ```r
 library(tradingeconomics)
 ```
-than type
+then type
 ```r
 login('users APIkey')
 ```
